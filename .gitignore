@@ -1,0 +1,9 @@
+/assets/
+/.sf/
+/node_modules/
+/.next/
+/out/
+/test-results/
+.env*
+*.tsbuildinfo
+next-env.d.ts
