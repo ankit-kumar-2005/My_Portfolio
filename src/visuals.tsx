@@ -27,7 +27,6 @@ export function Portrait() {
         sizes="(max-width:700px) 94vw,46vw"
         preload
       />
-      <span>◐ {mono ? "Colour" : "B&W"}</span>
     </button>
   );
 }

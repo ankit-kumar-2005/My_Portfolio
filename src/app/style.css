@@ -171,7 +171,6 @@ p {
   margin: 1em 0;
 }
 small,
-.portrait span,
 .entry button span {
   font:
     500 clamp(12px, 1vw, 21px)/1.4 ui-monospace,
@@ -436,19 +435,6 @@ a:hover svg,
 }
 .portrait[aria-pressed="true"] img {
   filter: grayscale(1);
-}
-.portrait span {
-  position: absolute;
-  bottom: 11%;
-  left: 50%;
-  transform: translateX(-50%);
-  color: white;
-  border: 1px solid #ffffff60;
-  border-radius: 99px;
-  padding: 0.5em 1em;
-  background: #10111fc9;
-  font-size: clamp(10px, 0.77vw, 16px);
-  white-space: nowrap;
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .portrait:hover img,
